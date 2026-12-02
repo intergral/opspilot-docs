@@ -56,6 +56,7 @@ Integrations are grouped into categories, each showing how many it holds. Use th
 | **Networking** | Service mesh and proxy tools |
 | **Observability** | Third-party monitoring and observability platforms |
 | **SDKs** | Language SDKs |
+| **Source code** | Git providers OpsPilot reads to correlate code with telemetry |
 | **Ticketing** | Issue tracking and project management tools |
 
 Use the **Search integrations** bar to find one by name, and the status dropdown beside it to filter by whether an integration is installed.
@@ -174,12 +175,6 @@ Browse and install these from the **Integrations** catalog in OpsPilot. Each int
 
     Connect Azure for VM, database, and other Azure Monitor metrics.
 
--   :material-code-tags: **[OpenTrace](https://app.opspilot.com/integrations/opentrace)** - Data
-
-    ---
-
-    Connect OpenTrace so OpsPilot can read your code alongside your telemetry.
-
 -   :material-database-outline: **[PostgreSQL](https://app.opspilot.com/integrations/postgres)** - Data
 
     ---
@@ -287,6 +282,24 @@ Browse and install these from the **Integrations** catalog in OpsPilot. Each int
     ---
 
     Zero-code eBPF auto-instrumentation for services running on the host.
+
+-   :material-code-tags: **[OpenTrace](https://app.opspilot.com/integrations/opentrace)** - Source code
+
+    ---
+
+    Connect OpenTrace so OpsPilot can read your code alongside your telemetry.
+
+-   :material-github: **[GitHub](https://app.opspilot.com/integrations/github)** - Source code
+
+    ---
+
+    Let OpsPilot read your code on GitHub to find the cause of what it sees in your telemetry.
+
+-   :material-gitlab: **[GitLab](https://app.opspilot.com/integrations/gitlab)** - Source code
+
+    ---
+
+    Let OpsPilot read your code on GitLab to find the cause of what it sees in your telemetry.
 
 -   :material-ticket-outline: **[Jira](https://app.opspilot.com/integrations/jira)** - Ticketing
 
@@ -420,10 +433,6 @@ The [FusionReactor agent](https://app.opspilot.com/integrations/fusionreactor-ag
 === "Observability"
 
     AppDynamics · Dash0 · Datadog · Grafana · Loki · Mimir · New Relic · Tempo
-
-=== "Source code"
-
-    GitHub · GitLab
 
 === "Ticketing"
 
