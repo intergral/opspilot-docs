@@ -15,7 +15,7 @@ On the welcome screen (**Let's set up OpsPilot for your organization**), choose 
 
 On each screen, tick everything you use, or **skip any question that doesn't apply**. For example, *Which languages and runtimes do you use?* offers .NET, Go, Java, Node.js, Python, and more:
 
-![The languages and runtimes onboarding question](images/onboarding-languages.png)
+![The languages and runtimes onboarding question](images/onboarding-languages.png){ width="460" }
 
 Choose **Finish** on the last question. If you're not ready, choose **Skip setup** - you can change your answers any time.
 
@@ -27,7 +27,7 @@ After the questions, OpsPilot opens your **Overview** and walks you through the 
 
 It opens on **Stage 1 - You've added the tools you already use**, then **Stage 2 - Is my data arriving, and what can OpsPilot see?**, continuing until setup is complete. You can **Skip setup** at any point and pick it up later.
 
-![The four-stage setup flow in the Overview](images/onboarding-stages.png)
+![The four-stage setup flow in the Overview](images/onboarding-stages.png){ width="720" }
 
 ### Check what's arriving
 
@@ -41,7 +41,7 @@ The **Integrations** panel on your Overview lists each integration with its stat
 
 Use **Show more** and **Show less** to expand or collapse the full list.
 
-![The Integrations panel on the Overview, showing healthy and not-sending integrations](images/onboarding-integrations.png)
+![The Integrations panel on the Overview, showing healthy and not-sending integrations](images/onboarding-integrations.png){ width="360" }
 
 ---
 
@@ -51,7 +51,7 @@ Choose **Check the install notes** next to an integration. Its page opens on the
 
 Repeat this for each integration that needs attention.
 
-![An integration's Installation guide tab](images/onboarding-install-guide.png)
+![An integration's Installation guide tab](images/onboarding-install-guide.png){ width="680" }
 
 ---
 
@@ -68,7 +68,7 @@ Once you're set up, OpsPilot shows **You're set up. Here's what'll happen next**
 
 These milestones are [Coworker](/Data-insights/Features/OpsPilot/Coworker/getting-started/), the AI SRE built into OpsPilot, at work - cataloguing your services, raising alerts, running tasks, and surfacing insights and situations. Start from the **Coworker** card on your Overview.
 
-![The "what happens next" checklist shown after setup](images/onboarding-whats-next.png)
+![The "what happens next" checklist shown after setup](images/onboarding-whats-next.png){ width="420" }
 
 ---
 
