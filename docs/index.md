@@ -1,6 +1,6 @@
 ﻿# Getting started with OpsPilot
 
-OpsPilot is an AI-powered observability and SRE platform. Sign up and it asks three quick questions about what you run, sets up the matching integrations for you, and shows exactly what's left to connect - so you're reading live telemetry in minutes instead of wiring up collectors by hand. The questions take under a minute, and you can change your answers any time.
+OpsPilot is an AI-powered observability and SRE platform. Sign up and it asks a short set of questions about what you run, sets up the matching integrations for you, then walks you through connecting them - so you're reading live telemetry in minutes instead of wiring up collectors by hand. The questions take about a minute, and you can change your answers any time.
 
 !!! info "Already have an account?"
     [Sign in](https://app.opspilot.com/auth/login) and head to your dashboard to start exploring your data. If you have an invitation, follow the link in your invitation email to access your organization.
@@ -11,45 +11,64 @@ OpsPilot is an AI-powered observability and SRE platform. Sign up and it asks th
 
 ## Step 1 - Tell us your stack
 
-On the welcome screen, choose **Get started**. Tick everything you use on each screen, or skip any question that doesn't apply:
+On the welcome screen (**Let's set up OpsPilot for your organization**), choose **Get started**. OpsPilot asks one short question for each kind of tool you might run - your chat tools, cloud providers, databases, languages and runtimes, and more. It's about a dozen questions, roughly a minute in total, and a progress bar tracks where you are.
 
-- **Where does your team talk?** Your chat tools.
-- **Which databases and data stores do you run?** For example Kafka, MySQL, or Redis.
-- **Which languages and runtimes do you use?** For example .NET, Go, Java, Node.js, or Python.
+On each screen, tick everything you use, or **skip any question that doesn't apply**. For example, *Which languages and runtimes do you use?* offers .NET, Go, Java, Node.js, Python, and more:
 
-Choose **Finish** on the last question. If you're not ready, choose **Do this later** on the welcome screen.
+![The languages and runtimes onboarding question](images/onboarding-languages.png)
 
-<!-- SCREENSHOT NEEDED: the languages and runtimes question -> images/onboarding-languages.png -->
+Choose **Finish** on the last question. If you're not ready, choose **Skip setup** - you can change your answers any time.
 
 ---
 
-## Step 2 - Open your Overview
+## Step 2 - Finish setup in your Overview
 
-OpsPilot sets up an integration for everything you picked. Choose **Go to Overview**. The [Integrations](/Data-insights/Features/integrations/) panel lists each one with its status:
+After the questions, OpsPilot opens your **Overview** and walks you through the rest of setup in four stages, shown as **Setting up · Stage _n_ of 4** with a progress bar. If you leave it, a banner reminds you that *Your organization's setup isn't finished* with a link to carry on.
+
+It opens on **Stage 1 - You've added the tools you already use**, then **Stage 2 - Is my data arriving, and what can OpsPilot see?**, continuing until setup is complete. You can **Skip setup** at any point and pick it up later.
+
+![The four-stage setup flow in the Overview](images/onboarding-stages.png)
+
+### Check what's arriving
+
+The **Integrations** panel on your Overview lists each integration with its status. The header shows how many **need attention**, with a line such as *6 not sending data · 7 from onboarding not installed*:
 
 | Status | Meaning | What to do |
 |---|---|---|
-| **Not sending data** | Set up, but OpsPilot isn't receiving data from it yet | Choose **Check the install notes** |
-| **Not installed** | Not installed yet | Choose **Install** |
 | **Healthy** | Connected and sending data | Nothing - you're done |
+| **Not sending data** | Installed, but OpsPilot isn't receiving data from it yet | Choose **Check the install notes** |
+| **Not installed** | Picked during onboarding but not installed yet | Install it from the catalog |
 
-<!-- SCREENSHOT NEEDED: the Integrations panel -> images/onboarding-integrations.png -->
+Use **Show more** and **Show less** to expand or collapse the full list.
+
+![The Integrations panel on the Overview, showing healthy and not-sending integrations](images/onboarding-integrations.png)
 
 ---
 
 ## Step 3 - Connect your integrations
 
-Choose **Check the install notes** next to an integration. Its page opens on the **Installation guide** tab. Follow the steps for your service, then deploy or restart it. Once data arrives, the integration turns green and shows **Healthy**.
+Choose **Check the install notes** next to an integration. Its page opens on the **Installation guide** tab - *Setting up Go*, for example. Follow the steps for your service, then deploy or restart it. Once data arrives, the integration turns green and shows **Healthy**.
 
-Repeat this for each integration in the panel.
+Repeat this for each integration that needs attention.
 
-<!-- SCREENSHOT NEEDED: an installation guide -> images/onboarding-install-guide.png -->
+![An integration's Installation guide tab](images/onboarding-install-guide.png)
 
 ---
 
-## Step 4 - Set up Coworker
+## Step 4 - See what happens next
 
-Once data is flowing, set up [Coworker](/Data-insights/Features/OpsPilot/Coworker/getting-started/), the AI SRE built into OpsPilot, to watch the services you care about. Choose **Set up** on the **Coworker** card on your Overview.
+Once you're set up, OpsPilot shows **You're set up. Here's what'll happen next** - a checklist it ticks off as each milestone lands:
+
+- **Watch service health** - catalog your services
+- **Turn on an alert** - browse and enable alerts
+- **Schedule a task** - create your first task
+- **Run your first task**
+- **First insight**
+- **First situation**
+
+These milestones are [Coworker](/Data-insights/Features/OpsPilot/Coworker/getting-started/), the AI SRE built into OpsPilot, at work - cataloguing your services, raising alerts, running tasks, and surfacing insights and situations. Start from the **Coworker** card on your Overview.
+
+![The "what happens next" checklist shown after setup](images/onboarding-whats-next.png)
 
 ---
 
