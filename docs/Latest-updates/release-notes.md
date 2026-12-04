@@ -1,6 +1,72 @@
 
 # FusionReactor Agent Releases
 
+## 2026.2.0 - 3rd Dec. 2026
+
+| Issue Type              | Summary                                                                                     |
+|-------------------------|---------------------------------------------------------------------------------------------|
+| New-Feature/Improvement | Improve and add instrumentation for CF tags in ColdFusion.                                  |
+| New-Feature/Improvement | Improve and add instrumentation for CF tags in Lucee.                                       |
+| New-Feature/Improvement | Add more support for Java virtual threads.                                                  |
+| Improvement             | Increase reliability of session tracking.                                                   |
+| Improvement             | Flag when a transaction has child transactions with errors for easier discoverability in the UI. |
+| Improvement             | Add notice to FRAM service logs when files owned by root may prevent proper function.       |
+| Improvement             | Add detection for newer versions of Lucee and Tomcat.                                        |
+| Improvement             | Add ability to use FRAM on Windows lacking WMIC.                                             |
+| Bug                     | Prevent race condition from disrupting metrics export.                                       |
+| Bug                     | Remove possibility of unbounded thread increase due to Cloud UI tunnel connection issues.   |
+| Bug                     | Stop config save errors from disabling reports.                                             |
+| Bug                     | Ensure detection of classes recompiled by Lucee is correct everywhere.                       |
+| Bug                     | Escape log labels to prevent ingest errors.                                                 |
+| Bug                     | Prevent NPE in log processing due to faulty config.                                         |
+
+## 2026.1.3 - 29th Jun. 2026
+
+| Issue Type  | Summary                                                            |
+|-------------|--------------------------------------------------------------------|
+| Improvement | Expose license and data shipping state in FRAPI.                   |
+| Bug         | Further increase the reliability of the UI tunnel connection.      |
+| Bug         | Ensure instance name config changes are reflected in exported data. |
+| Bug         | Decrease likelihood of config corruption on unplanned shutdowns.   |
+
+## 2026.1.2 - 26th May 2026
+
+| Issue Type  | Summary                               |
+|-------------|---------------------------------------|
+| Bug         | Fix cfhttp tracking for Lucee 7.      |
+| Improvement | Expose more transaction info in FRAPI. |
+| Improvement | Export Linux meminfo as metrics.      |
+
+## 2026.1.1 - 6th May 2026
+
+| Issue Type  | Summary                            |
+|-------------|------------------------------------|
+| Improvement | Reduce cardinality of request metrics. |
+
+## 2026.1.0 - 20th Apr. 2026
+
+| Issue Type  | Summary                                                                                     |
+|-------------|---------------------------------------------------------------------------------------------|
+| New Feature | Add new request metrics for HTTP, database, and messaging transactions.                     |
+| New Feature | Add new/improved JVM metrics.                                                               |
+| New Feature | Add support for changing metric names and recordings to be more OTel-like.                   |
+| New Feature | Add ability to exports JVM metrics similar to Prometheus' JMX exporter.                      |
+| Improvement | Add support for sending emails without requiring an SMTP server.                             |
+| Bug         | Fix variables not showing within the debugger, when using Java 21+.                         |
+| New Feature | Include ColdFusion DB Pool metrics in the exported metrics.                                  |
+| Bug         | Prevent debugger from showing the incorrect Lucee file contents when sources are configured. |
+| Bug         | Separate Lucee classes by filename when different files are compiled to the same class name. |
+| Bug         | Fix thread ID parsing, in the debugger, when the ID is a single digit (<10).                |
+| Improvement | Update support for tracking later versions of Mongo transactions to prevent errors.          |
+| Improvement | Capture additional Lucee request errors.                                                    |
+| New Feature | Add support for capturing Lucee stack trace on errors.                                       |
+| New Feature | Add support for disabling/enabling specific locations on installed breakpoints.              |
+| Bug         | Increase reliability of the UI tunnel connection.                                           |
+| Improvement | Add status page for non-cloud users that export data.                                        |
+| Bug         | Prevent possible IllegalArgumentException when using Framework One (FW/1).                   |
+| New Feature | Add option to add query parameters to request metrics' route label/attribute.               |
+| Improvement | Update automatic installer (FRAM) to use correct debug library for Mac ARM64.                |
+
 ## 2025.2.1 - 3rd feb. 2026
 
 | Issue Type | Summary                                                                                         |
