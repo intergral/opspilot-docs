@@ -67,7 +67,7 @@
 | New Feature | Add option to add query parameters to request metrics' route label/attribute.               |
 | Improvement | Update automatic installer (FRAM) to use correct debug library for Mac ARM64.                |
 
-## 2025.2.1 - 3rd feb. 2026
+## 2025.2.1 - 3rd Feb. 2026
 
 | Issue Type | Summary                                                                                         |
 |------------|-------------------------------------------------------------------------------------------------|
