@@ -1,4 +1,11 @@
-# Integrations Hub
+---
+hero:
+  title: "Integrations Hub"
+  eyebrow: "Integrations"
+  label: "likely next step:"
+  finding: "connect your stack"
+  href: "#installing-an-integration"
+---
 
 === "Integrations Hub"
 

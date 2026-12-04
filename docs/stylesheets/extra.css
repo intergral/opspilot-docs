@@ -1,30 +1,14 @@
 /* ==========================================================================
-   OpsPilot docs: Focus brand (matches opspilot.com, relaunched 25 Nov 2026)
-   Palette and type from the OpsPilot Brand Guidelines v1.3.
-   Dark (Ink) is the main look; light mode is "Focus White".
+   OpsPilot docs: Focus brand
+   Checked against the OpsPilot Brand Guidelines v1.4 (27 Nov 2026).
+   Colours come only from opspilot-tokens.css (the official token file,
+   loaded first). Docs pages are a "Quiet" layout (page 42): type and
+   space, no noise field, no brackets.
+   Dark (Focus) is the main look; light mode is Focus White.
    ========================================================================== */
 
 :root {
-  --op-ink: #0E1015;
-  --op-ink-deep: #0A0B0F;
-  --op-graphite: #171920;
-  --op-graphite-2: #1D2029;
-  --op-line: #2A2E38;
-  --op-line-2: #3A3F4B;
-  --op-orange: #FF4F00;      /* Signal Orange: large text, accents, buttons */
-  --op-orange-hover: #FF6A26;
-  --op-ember: #D93D00;       /* small orange text on white */
-  --op-white: #FFFFFF;
-  --op-paper: #EEF0F3;
-  --op-cloud: #F6F7F9;
-  --op-haze: #E3E7ED;
-  --op-slate: #5B6474;
-  --op-noise: #8E97A8;
-  --op-mist: #C7CDD6;
-  --op-radius-s: 4px;
-  --op-radius: 6px;
-  --op-radius-l: 12px;
-  --op-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --op-ink-60: rgba(14, 16, 21, 0.6);
 }
 
 /* ---------- Colour schemes ---------- */
@@ -33,39 +17,40 @@
   --md-hue: 225;
   --md-default-bg-color: var(--op-ink);
   --md-default-bg-color--light: var(--op-graphite);
-  --md-default-fg-color: var(--op-white);
-  --md-default-fg-color--light: var(--op-mist);
+  --md-default-fg-color: var(--op-paper);
+  --md-default-fg-color--light: var(--op-noise);
   --md-default-fg-color--lighter: var(--op-noise);
   --md-default-fg-color--lightest: var(--op-line);
   --md-primary-fg-color: var(--op-ink);
   --md-primary-fg-color--light: var(--op-ink);
   --md-primary-fg-color--dark: var(--op-ink);
   --md-primary-bg-color: var(--op-white);
-  --md-accent-fg-color: var(--op-orange);
+  --md-accent-fg-color: var(--op-signal-orange);
   --md-accent-fg-color--transparent: rgba(255, 79, 0, 0.12);
-  --md-typeset-color: var(--op-mist);
-  --md-typeset-a-color: var(--op-orange);
+  --md-typeset-color: var(--op-paper);
+  --md-typeset-a-color: var(--op-signal-orange);
   --md-typeset-mark-color: rgba(255, 79, 0, 0.3);
   --md-typeset-table-color: var(--op-line);
   --md-code-bg-color: var(--op-graphite);
-  --md-code-fg-color: #E6E9EE;
+  --md-code-fg-color: var(--op-paper);
   --md-admonition-bg-color: var(--op-graphite);
   --md-footer-bg-color: var(--op-ink);
-  --md-footer-bg-color--dark: var(--op-ink-deep);
+  --md-footer-bg-color--dark: var(--op-ink);
+  --md-footer-fg-color: var(--op-paper);
+  --md-footer-fg-color--light: var(--op-noise);
+  --md-footer-fg-color--lighter: var(--op-noise);
+  --op-heading: var(--op-white);
+  --op-text-muted: var(--op-noise);
+  --op-link: var(--op-signal-orange);
   --op-surface: var(--op-graphite);
   --op-border: var(--op-line);
-  --op-border-strong: var(--op-line-2);
-  --op-heading: var(--op-white);
-  --op-label: var(--op-noise);
-  --op-link: var(--op-orange);
-  --op-nav-link: var(--op-mist);
 }
 
 [data-md-color-scheme="default"] {
   --md-default-bg-color: var(--op-white);
   --md-default-bg-color--light: var(--op-cloud);
   --md-default-fg-color: var(--op-ink);
-  --md-default-fg-color--light: #3A404C;
+  --md-default-fg-color--light: var(--op-slate);
   --md-default-fg-color--lighter: var(--op-slate);
   --md-default-fg-color--lightest: var(--op-haze);
   --md-primary-fg-color: var(--op-ink);       /* header stays Ink, like the site nav */
@@ -74,7 +59,7 @@
   --md-primary-bg-color: var(--op-white);
   --md-accent-fg-color: var(--op-ember);
   --md-accent-fg-color--transparent: rgba(217, 61, 0, 0.08);
-  --md-typeset-color: #2B303B;
+  --md-typeset-color: var(--op-ink);
   --md-typeset-a-color: var(--op-ember);
   --md-typeset-mark-color: rgba(255, 79, 0, 0.2);
   --md-typeset-table-color: var(--op-haze);
@@ -82,20 +67,27 @@
   --md-code-fg-color: var(--op-ink);
   --md-admonition-bg-color: var(--op-cloud);
   --md-footer-bg-color: var(--op-ink);
-  --md-footer-bg-color--dark: var(--op-ink-deep);
+  --md-footer-bg-color--dark: var(--op-ink);
+  --md-footer-fg-color: var(--op-paper);
+  --md-footer-fg-color--light: var(--op-noise);
+  --md-footer-fg-color--lighter: var(--op-noise);
+  --op-heading: var(--op-ink);
+  --op-text-muted: var(--op-slate);
+  --op-link: var(--op-ember);                 /* small orange text on White = Ember */
   --op-surface: var(--op-cloud);
   --op-border: var(--op-haze);
-  --op-border-strong: #CDD3DC;
-  --op-heading: var(--op-ink);
-  --op-label: var(--op-slate);
-  --op-link: var(--op-ember);
-  --op-nav-link: #3A404C;
+}
+
+/* Fonts with the fallbacks from page 30 (Arial; Consolas or Menlo) */
+body {
+  --md-text-font-family: var(--md-text-font, _), var(--op-font-sans);
+  --md-code-font-family: var(--md-code-font, _), var(--op-font-mono);
 }
 
 ::selection { background: rgba(255, 79, 0, 0.28); }
 
 :focus-visible {
-  outline: 2px solid var(--op-orange);
+  outline: 2px solid var(--op-signal-orange);
   outline-offset: 2px;
 }
 
@@ -108,31 +100,49 @@
 }
 .md-header--shadow { box-shadow: none; }
 .md-header__title { display: none; }
-.md-header__button.md-logo img,
-.md-header__button.md-logo svg { width: 120px; height: auto; }
 .md-header__inner { display: flex; align-items: center; }
 .md-header__inner .md-header__button.md-logo { margin-right: auto; }
+
+/* Horizontal logo at its 100px digital minimum: in the 48px header that
+   leaves one symbol radius (12px) clear above and below (page 19). */
+.md-header__button.md-logo img,
+.md-header__button.md-logo svg {
+  width: 100px;
+  height: auto;
+}
 
 .md-search__form {
   background-color: var(--op-graphite);
   border: 1px solid var(--op-line);
-  border-radius: var(--op-radius);
+  border-radius: var(--op-radius-md);
 }
-.md-search__form:hover { background-color: var(--op-graphite-2); }
+.md-search__form:hover { background-color: var(--op-graphite); border-color: var(--op-noise); }
 .md-search__input::placeholder { color: var(--op-noise); }
 [data-md-toggle="search"]:checked ~ .md-header .md-search__form {
-  border-radius: var(--op-radius) var(--op-radius) 0 0;
+  border-radius: var(--op-radius-md) var(--op-radius-md) 0 0;
 }
 
-.md-source { color: var(--op-mist); }
+.md-source { color: var(--op-paper); font-size: 0.7rem; }
 .md-source:hover { color: var(--op-white); }
+.md-source__facts { display: none; }
 
-/* ---------- Typography ---------- */
+/* ---------- Typography (page 31: web body 16/1.6 Light, headlines SemiBold) ---------- */
 
 .md-typeset {
-  font-size: 0.8rem;               /* 16px body */
-  line-height: 1.7;
+  font-size: 0.8rem;               /* 16px */
+  line-height: 1.6;
+  font-weight: var(--op-weight-light);
 }
+
+/* Body line length 45-75 characters (page 32) */
+.md-typeset p,
+.md-typeset li { max-width: 35em; }
+.md-typeset table p,
+.md-typeset table li,
+.md-typeset .admonition-title,
+.md-typeset summary,
+.md-typeset p:has(img, iframe, video),
+.md-typeset li:has(> img) { max-width: none; }
 
 .md-typeset h1,
 .md-typeset h2,
@@ -141,214 +151,179 @@
 .md-typeset h5,
 .md-typeset h6 {
   color: var(--op-heading);
-  letter-spacing: -0.01em;
+  font-weight: var(--op-weight-semibold);
 }
-
 .md-typeset h1 {
-  font-weight: 600;
   font-size: 2.2em;
-  letter-spacing: -0.025em;
+  letter-spacing: -0.015em;
   line-height: 1.15;
   margin-bottom: 1em;
 }
+.md-typeset h2 { font-size: 1.5em; letter-spacing: -0.01em; margin-top: 2em; }
+.md-typeset h3 { font-size: 1.2em; }
 
-.md-typeset h2 {
-  font-weight: 600;
-  font-size: 1.5em;
-  letter-spacing: -0.02em;
-  margin-top: 2em;
-}
+.md-typeset strong { color: var(--op-heading); font-weight: var(--op-weight-semibold); }
 
-.md-typeset h3 { font-weight: 600; font-size: 1.2em; }
-.md-typeset h4 { font-weight: 600; }
-
-.md-typeset strong { color: var(--op-heading); font-weight: 600; }
+/* No italics for emphasis (page 32); Lexend has no italic, so use weight */
+.md-typeset em { font-style: normal; font-weight: var(--op-weight-medium); }
 
 .md-typeset a { color: var(--op-link); text-underline-offset: 3px; }
 .md-typeset a:hover { color: var(--op-link); text-decoration: underline; }
 
 .md-typeset hr { border-bottom: 1px solid var(--op-border); }
 
-.md-typeset .headerlink { color: var(--op-label); }
+.md-typeset .headerlink { color: var(--op-text-muted); }
 .md-typeset .headerlink:hover,
-.md-typeset [id]:target .headerlink { color: var(--op-orange); }
+.md-typeset [id]:target .headerlink { color: var(--op-link); }
 
 /* ---------- Left navigation ---------- */
 
-.md-nav { font-size: 0.7rem; line-height: 1.5; }   /* 14px: brand minimum on screen */
+.md-nav { font-size: 0.7rem; line-height: 1.5; }   /* 14px: minimum on screen (page 33) */
 .md-nav--primary > .md-nav__title { display: none; }
 
-/* Section labels: mono, uppercase, like the site's eyebrow labels */
+/* Section labels: JetBrains Mono Medium, uppercase, +12% (page 31) */
 .md-nav--primary > .md-nav__list > .md-nav__item--section > .md-nav__link,
 .md-nav__item--section > label.md-nav__link {
-  font-family: var(--op-mono);
+  font-family: var(--op-font-mono);
   font-size: 0.7rem;
-  font-weight: 500;
-  letter-spacing: 0.12em;
+  font-weight: var(--op-weight-medium);
+  letter-spacing: var(--op-tracking-label);
   text-transform: uppercase;
-  color: var(--op-label);
+  color: var(--op-text-muted);
   margin-top: 1.6em;
 }
 
-.md-nav__link {
-  color: var(--op-nav-link);
-  padding: 0.2em 0;
-}
+.md-nav__link { color: var(--md-default-fg-color); padding: 0.2em 0; }
 .md-nav__link:hover,
-.md-nav__link:focus { color: var(--md-default-fg-color); }
+.md-nav__link:focus { color: var(--op-link); }
 
 .md-nav__link--active,
 .md-nav__item .md-nav__link--active {
   color: var(--op-link);
-  font-weight: 500;
-}
-
-/* Active page: orange marker to the left */
-.md-sidebar--primary .md-nav__link--active:not(.md-nav__container) {
-  position: relative;
-}
-.md-sidebar--primary .md-nav__link--active:not(.md-nav__container)::before {
-  content: "";
-  position: absolute;
-  left: -0.6rem;
-  top: 0.25em;
-  bottom: 0.25em;
-  width: 2px;
-  border-radius: 2px;
-  background: var(--op-orange);
+  font-weight: var(--op-weight-medium);
 }
 
 /* Table of contents (right) */
 .md-sidebar--secondary .md-nav__title {
-  font-family: var(--op-mono);
+  font-family: var(--op-font-mono);
   font-size: 0.7rem;
-  font-weight: 500;
-  letter-spacing: 0.12em;
+  font-weight: var(--op-weight-medium);
+  letter-spacing: var(--op-tracking-label);
   text-transform: uppercase;
-  color: var(--op-label);
+  color: var(--op-text-muted);
   background: transparent;
   box-shadow: none;
 }
-.md-sidebar--secondary .md-nav__link { color: var(--op-label); }
+.md-sidebar--secondary .md-nav__link { color: var(--op-text-muted); }
 .md-sidebar--secondary .md-nav__link--active,
 .md-sidebar--secondary .md-nav__link:hover { color: var(--md-default-fg-color); }
 
-/* ---------- Buttons ---------- */
+/* ---------- Buttons (page 45) ---------- */
 
 .md-typeset .md-button {
   width: min(300px, 100%);
   text-align: center;
-  font-weight: 500;
-  border: 2px solid var(--op-border-strong);
-  border-radius: var(--op-radius);
+  font-weight: var(--op-weight-medium);
+  border: 0;
+  border-radius: var(--op-radius-md);
   color: var(--md-default-fg-color);
-  padding: 0.55em 1.2em;
-  transition: border-color 0.2s, background-color 0.2s, color 0.2s;
+  box-shadow: inset 0 0 0 1.5px currentColor;   /* secondary: 1.5px outline in the text colour */
+  padding: 0.6em 1.2em;
 }
 .md-typeset .md-button:hover,
 .md-typeset .md-button:focus {
-  border-color: var(--op-orange);
   background-color: transparent;
-  color: var(--md-default-fg-color);
+  color: var(--op-link);
+  box-shadow: inset 0 0 0 1.5px var(--op-link);
 }
 
-/* Primary: Ink text on Signal Orange (white on orange fails contrast) */
+/* Primary: Ink on Signal Orange; never white on orange */
 .md-typeset .md-button--primary {
-  background-color: var(--op-orange);
-  border-color: var(--op-orange);
+  background-color: var(--op-signal-orange);
   color: var(--op-ink);
-  font-weight: 600;
+  font-weight: var(--op-weight-semibold);
+  box-shadow: none;
 }
+/* Hover: White on Ember (4.5:1, AA) */
 .md-typeset .md-button--primary:hover,
 .md-typeset .md-button--primary:focus {
-  background-color: var(--op-orange-hover);
-  border-color: var(--op-orange-hover);
-  color: var(--op-ink);
+  background-color: var(--op-ember);
+  color: var(--op-white);
+  box-shadow: none;
 }
 
 /* ---------- Code ---------- */
 
-.md-typeset code {
-  border-radius: var(--op-radius-s);
-  font-size: 0.85em;
+.md-typeset code,
+.md-typeset kbd {
+  border-radius: var(--op-radius-sm);
+  font-size: max(0.7rem, 0.875em);              /* never under 14px */
 }
-.md-typeset :not(pre) > code {
-  border: 1px solid var(--op-border);
-  padding: 0.05em 0.35em;
-}
-.md-typeset pre > code {
-  border: 1px solid var(--op-border);
-  border-radius: var(--op-radius);
-}
-.md-typeset .highlight .filename,
-.md-typeset .highlighttable .filename {
-  font-family: var(--op-mono);
+.md-typeset :not(pre) > code { border: 1px solid var(--op-border); padding: 0.05em 0.35em; }
+.md-typeset pre > code { border: 1px solid var(--op-border); border-radius: var(--op-radius-md); }
+.md-typeset .highlight .filename {
+  font-family: var(--op-font-mono);
   background-color: var(--op-surface);
   border: 1px solid var(--op-border);
   border-bottom: 0;
-  border-radius: var(--op-radius) var(--op-radius) 0 0;
+  border-radius: var(--op-radius-md) var(--op-radius-md) 0 0;
 }
-.md-clipboard { color: var(--op-label); }
+.md-clipboard { color: var(--op-text-muted); }
 .md-clipboard:hover,
-.md-clipboard:focus { color: var(--op-orange); }
+.md-clipboard:focus { color: var(--op-link); }
 
-/* ---------- Admonitions ---------- */
+/* ---------- Admonitions: Graphite/Cloud cards with a 2px border (page 45) ---------- */
 
 .md-typeset .admonition,
 .md-typeset details {
   font-size: 0.75rem;                 /* 15px */
+  font-weight: var(--op-weight-light);
   background-color: var(--op-surface);
-  border: 1px solid var(--op-border);
+  border: 2px solid var(--op-border);
   border-left-width: 3px;
-  border-radius: var(--op-radius);
+  border-radius: var(--op-radius-md);
   box-shadow: none;
 }
-.md-typeset .admonition-title,
-.md-typeset summary {
-  font-weight: 600;
-  color: var(--op-heading);
-  background-color: transparent !important;
-  border-bottom: 1px solid var(--op-border);
-}
-
-/* Keep the frame neutral; only the left edge carries the type colour */
 .md-typeset .admonition[class],
 .md-typeset details[class] {
   border-top-color: var(--op-border);
   border-right-color: var(--op-border);
   border-bottom-color: var(--op-border);
 }
+.md-typeset .admonition-title,
+.md-typeset summary {
+  font-weight: var(--op-weight-semibold);
+  color: var(--op-heading);
+  background-color: transparent !important;
+  border-bottom: 1px solid var(--op-border);
+}
 
-/* Brand accents for the common types; status types keep their meaning */
-.md-typeset .admonition.note, .md-typeset details.note,
-.md-typeset .admonition.info, .md-typeset details.info,
-.md-typeset .admonition.abstract, .md-typeset details.abstract {
-  border-left-color: var(--op-noise);
-}
-.md-typeset .note > .admonition-title::before, .md-typeset .note > summary::before,
-.md-typeset .info > .admonition-title::before, .md-typeset .info > summary::before,
-.md-typeset .abstract > .admonition-title::before, .md-typeset .abstract > summary::before {
-  background-color: var(--op-noise);
-}
-.md-typeset .admonition.tip, .md-typeset details.tip {
-  border-left-color: var(--op-orange);
-}
-.md-typeset .tip > .admonition-title::before, .md-typeset .tip > summary::before {
-  background-color: var(--op-orange);
-}
+/* Left edge: neutral by default. Orange is kept for the answer, not for
+   tips (page 26); status colours only where they mean a status (page 28). */
+.md-typeset .admonition[class], .md-typeset details[class] { border-left-color: var(--op-text-muted); }
+.md-typeset :is(.admonition, details)[class] > :is(.admonition-title, summary)::before { background-color: var(--op-text-muted); }
+
+.md-typeset :is(.admonition, details):is(.warning, .caution, .attention) { border-left-color: var(--op-warning); }
+.md-typeset :is(.warning, .caution, .attention) > :is(.admonition-title, summary)::before { background-color: var(--op-warning); }
+
+.md-typeset :is(.admonition, details):is(.danger, .error, .failure, .fail, .missing, .bug) { border-left-color: var(--op-critical); }
+.md-typeset :is(.danger, .error, .failure, .fail, .missing, .bug) > :is(.admonition-title, summary)::before { background-color: var(--op-critical); }
+
+.md-typeset :is(.admonition, details):is(.success, .check, .done) { border-left-color: var(--op-healthy); }
+.md-typeset :is(.success, .check, .done) > :is(.admonition-title, summary)::before { background-color: var(--op-healthy); }
 
 /* ---------- Tables ---------- */
 
 .md-typeset table:not([class]) {
   border: 1px solid var(--op-border);
-  border-radius: var(--op-radius);
+  border-radius: var(--op-radius-md);
   box-shadow: none;
   font-size: 0.75rem;
 }
 .md-typeset table:not([class]) th {
   background-color: var(--op-surface);
   color: var(--op-heading);
-  font-weight: 600;
+  font-weight: var(--op-weight-semibold);
   border-bottom: 1px solid var(--op-border);
 }
 .md-typeset table:not([class]) td { border-top: 1px solid var(--op-border); }
@@ -357,45 +332,27 @@
 /* ---------- Content tabs ---------- */
 
 .md-typeset .tabbed-labels > label {
-  font-weight: 500;
-  color: var(--op-label);
+  font-size: 0.7rem;
+  font-weight: var(--op-weight-medium);
+  color: var(--op-text-muted);
 }
-.md-typeset .tabbed-labels > label:hover { color: var(--md-default-fg-color); }
+.md-typeset .tabbed-labels > label:hover,
 .md-typeset .tabbed-set > input:checked + label,
 .md-typeset .tabbed-labels > label.tabbed-label--active { color: var(--md-default-fg-color); }
-.md-typeset .tabbed-labels::before { background: var(--op-orange); }
+.md-typeset .tabbed-labels::before { background: var(--op-link); }
 
-/* ---------- Images ---------- */
-
-.md-typeset img:not(.twemoji):not([src$=".svg"]) {
-  border-radius: var(--op-radius);
-}
-.md-typeset .image-caption,
-.md-typeset figcaption {
-  font-size: 0.7rem;
-  color: var(--op-label);
-}
-
-/* ---------- Focus brackets (brand device) ----------
-   Four Signal Orange corners. Shown on hover/focus of cards and
-   language tiles, so only one set is ever visible at a time. */
+/* ---------- Cards and tiles: fill, 2px border, 12px radius (page 45) ---------- */
 
 .md-typeset .grid.cards > ul > li,
 .md-typeset .grid.cards > ol > li,
 .md-typeset .grid > .card,
 .lang-btn {
-  --op-br: var(--op-orange);
-  --op-arm: 12px;
-  --op-st: 2px;
   background-color: var(--op-surface);
-  border: 1px solid var(--op-border);
-  border-radius: var(--op-radius-l);
+  border: 2px solid var(--op-border);
+  border-radius: var(--op-radius-lg);
   box-shadow: none;
-  background-repeat: no-repeat;
-  background-size: 0 0;
-  transition: border-color 0.2s, background-size 0.2s;
+  transition: border-color var(--op-dur) var(--op-ease);
 }
-
 .md-typeset .grid.cards > ul > li:hover,
 .md-typeset .grid.cards > ul > li:focus-within,
 .md-typeset .grid.cards > ol > li:hover,
@@ -404,78 +361,92 @@
 .md-typeset .grid > .card:focus-within,
 .lang-btn:hover,
 .lang-btn:focus-visible {
-  border-color: var(--op-border-strong);
+  border-color: var(--op-text-muted);
   box-shadow: none;
-  background-image:
-    linear-gradient(var(--op-br), var(--op-br)), linear-gradient(var(--op-br), var(--op-br)),
-    linear-gradient(var(--op-br), var(--op-br)), linear-gradient(var(--op-br), var(--op-br)),
-    linear-gradient(var(--op-br), var(--op-br)), linear-gradient(var(--op-br), var(--op-br)),
-    linear-gradient(var(--op-br), var(--op-br)), linear-gradient(var(--op-br), var(--op-br));
-  background-position:
-    8px 8px, 8px 8px,
-    calc(100% - 8px) 8px, calc(100% - 8px) 8px,
-    8px calc(100% - 8px), 8px calc(100% - 8px),
-    calc(100% - 8px) calc(100% - 8px), calc(100% - 8px) calc(100% - 8px);
-  background-size:
-    var(--op-arm) var(--op-st), var(--op-st) var(--op-arm),
-    var(--op-arm) var(--op-st), var(--op-st) var(--op-arm),
-    var(--op-arm) var(--op-st), var(--op-st) var(--op-arm),
-    var(--op-arm) var(--op-st), var(--op-st) var(--op-arm);
 }
+
+/* Icons in Paper / Ink (page 46) */
+.md-typeset .grid.cards .twemoji,
+.md-typeset .grid.cards .lg { color: var(--md-default-fg-color); }
+
+/* ---------- Images ---------- */
+
+.md-typeset img:not(.twemoji):not([src$=".svg"]) { border-radius: var(--op-radius-md); }
+.md-typeset .image-caption,
+.md-typeset figcaption { font-size: 0.7rem; color: var(--op-text-muted); }
+
+/* ---------- Small text floor: 14px everywhere (page 33) ---------- */
+
+.md-typeset .footnote,
+.md-typeset small,
+.md-search-result__meta,
+.md-search-result__teaser,
+.md-search-result__more > summary,
+.md-search__suggest,
+.md-typeset .md-tag,
+.md-tooltip,
+.md-tooltip2,
+.md-skip { font-size: 0.7rem; }
 
 /* ---------- Footer ---------- */
 
 .md-footer { background-color: var(--op-ink); border-top: 1px solid var(--op-line); }
-.md-footer-meta { background-color: var(--op-ink-deep); }
-.md-footer__title, .md-footer__direction { color: var(--op-mist); }
+.md-footer-meta { background-color: var(--op-ink); border-top: 1px solid var(--op-line); }
+.md-footer__title { color: var(--op-paper); }
 .md-footer__direction {
-  font-family: var(--op-mono);
-  letter-spacing: 0.12em;
+  font-family: var(--op-font-mono);
+  font-weight: var(--op-weight-medium);
+  letter-spacing: var(--op-tracking-label);
   text-transform: uppercase;
   font-size: 0.7rem;
   color: var(--op-noise);
 }
 .md-footer__link:hover .md-footer__title { color: var(--op-white); }
-.md-footer__link:hover .md-footer__button { color: var(--op-orange); }
-.md-copyright, .md-copyright a { color: var(--op-noise); font-size: 0.7rem; }
+.md-footer__link:hover .md-footer__button { color: var(--op-signal-orange); }
+
+/* Endorsement line "An Intergral product" in JetBrains Mono (page 22) */
+.md-copyright,
+.md-copyright a {
+  font-family: var(--op-font-mono);
+  font-size: 0.7rem;
+  color: var(--op-noise);
+}
 .md-copyright a:hover { color: var(--op-white); }
 
 .md-top {
   background-color: var(--op-graphite);
-  color: var(--op-white);
+  color: var(--op-paper);
   border: 1px solid var(--op-line);
   box-shadow: none;
+  font-size: 0.7rem;
 }
-.md-top:hover { background-color: var(--op-orange); color: var(--op-ink); }
+.md-top:hover { background-color: var(--op-signal-orange); color: var(--op-ink); }
 
-/* ---------- Page components (unchanged behaviour, new colours) ---------- */
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}
 
-/* Severity colours */
-.sev-badge { font-weight: 700; }
-.sev-1 { color: #ef4444; }
-.sev-2 { color: #f97316; }
-.sev-3 { color: #3b82f6; }
-.sev-4 { color: #22c55e; }
+/* ---------- Page components ---------- */
+
+/* Severity colours: the brand's status colours (page 28). Always next to a word. */
+.sev-badge { font-weight: var(--op-weight-semibold); }
+.sev-1 { color: var(--op-critical); }
+.sev-2 { color: var(--op-warning); }
+.sev-3 { color: var(--op-data-blue); }
+.sev-4 { color: var(--op-healthy); }
 
 /* Side-by-side intro: video left, text right */
-.intro-with-video {
-  display: flex;
-  gap: 24px;
-  align-items: center;
-  margin-bottom: 1.5rem;
-}
+.intro-with-video { display: flex; gap: 24px; align-items: center; margin-bottom: 1.5rem; }
 .intro-with-video .video-side { flex: 1; }
 .intro-with-video .video-side iframe {
   width: 100%;
   aspect-ratio: 16 / 9;
   display: block;
   border: 0;
-  border-radius: var(--op-radius);
+  border-radius: var(--op-radius-md);
 }
 .intro-with-video .intro-text { flex: 1; }
-@media (max-width: 600px) {
-  .intro-with-video { flex-direction: column; }
-}
+@media (max-width: 600px) { .intro-with-video { flex-direction: column; } }
 
 /* Responsive video embeds */
 .video-wrapper {
@@ -484,26 +455,15 @@
   height: 0;
   overflow: hidden;
   margin-bottom: 1.5rem;
-  border-radius: var(--op-radius);
+  border-radius: var(--op-radius-md);
   border: 1px solid var(--op-border);
 }
-.video-wrapper iframe {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-}
+.video-wrapper iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
 .video-right { display: block; margin-left: auto; margin-right: 0; }
 .video-left { display: block; margin-left: 0; margin-right: auto; }
 
-/* Language selector tiles on Get Started */
-.lang-grid {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  margin: 16px 0;
-}
+/* Language tiles */
+.lang-grid { display: flex; flex-wrap: wrap; gap: 12px; margin: 16px 0; }
 .lang-btn {
   display: flex;
   flex-direction: column;
@@ -511,7 +471,7 @@
   justify-content: center;
   gap: 8px;
   width: 96px;
-  padding: 16px 10px;
+  padding: 16px 8px;
   text-decoration: none !important;
   color: var(--md-default-fg-color) !important;
 }
@@ -524,4 +484,78 @@
   opacity: 1 !important;
   max-width: none !important;
 }
-.lang-btn span { font-size: 0.7rem; font-weight: 500; }
+.lang-btn span { font-size: 0.7rem; font-weight: var(--op-weight-medium); }
+
+/* ---------- Section hero (landing pages only, opt in with `hero:` front matter) ----------
+   Focus system, one set of brackets, noise faded away from the copy. */
+
+.md-typeset .op-hero {
+  position: relative;
+  margin: 0 0 2rem;
+  padding: 1.6rem 1.6rem 1.5rem;
+  min-height: 11rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 0.6rem;
+  border: 2px solid var(--op-border);
+  border-radius: var(--op-radius-lg);
+  /* Clear the noise from behind the copy (page 42): solid on the left, fading out to the right */
+  background:
+    linear-gradient(90deg, var(--op-ink) 0%, var(--op-ink) 40%, rgba(14, 16, 21, 0) 85%),
+    var(--op-ink) url("../assets/brand/opspilot-noise-dark-banner.jpg") right center / cover no-repeat;
+  overflow: hidden;
+}
+[data-md-color-scheme="default"] .md-typeset .op-hero {
+  background:
+    linear-gradient(90deg, var(--op-white) 0%, var(--op-white) 40%, rgba(255, 255, 255, 0) 85%),
+    var(--op-white) url("../assets/brand/opspilot-noise-light-banner.jpg") right center / cover no-repeat;
+}
+.md-typeset .op-hero > * { max-width: none; margin: 0; }
+
+.md-typeset .op-hero__eyebrow {
+  font-family: var(--op-font-mono);
+  font-size: 0.7rem;
+  font-weight: var(--op-weight-medium);
+  letter-spacing: var(--op-tracking-label);
+  text-transform: uppercase;
+  color: var(--op-text-muted);
+}
+.md-typeset .op-hero__title {
+  font-size: 2rem;
+  font-weight: var(--op-weight-semibold);
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+  color: var(--op-heading);
+}
+.md-typeset .op-hero__line {
+  margin-top: 0.6rem;
+  font-family: var(--op-font-mono);
+  font-size: 0.8rem;
+  font-weight: var(--op-weight-semibold);
+  color: var(--op-heading);
+  background: var(--md-default-bg-color);
+  text-decoration: none;
+}
+.md-typeset .op-hero__line:hover { color: var(--op-link); text-decoration: none; }
+.md-typeset .op-hero__label { color: var(--op-text-muted); }
+
+/* The banner is the page's h1. Banner pages have no "# Title" line, so this
+   only hides the fallback heading the theme adds (or a leftover one). */
+.md-typeset .op-hero ~ h1:first-of-type { display: none; }
+
+/* Keep the edit and view-source buttons in the banner's top-right corner */
+.md-content__inner:has(> .op-hero) { position: relative; }
+.md-content__inner > .op-hero ~ .md-content__button {
+  position: absolute;
+  top: calc(1.2rem + 0.8rem);
+  right: 0.8rem;
+  margin: 0;
+  z-index: 1;
+}
+
+@media (max-width: 600px) {
+  .md-typeset .op-hero { min-height: 0; padding: 1.2rem; }
+  .md-typeset .op-hero__title { font-size: 1.8rem; }
+}

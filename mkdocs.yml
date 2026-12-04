@@ -7,8 +7,9 @@ edit_uri: edit/main/docs/
 
 theme:
   name: material
-  favicon: op-logo-white.png
-  logo: Data-insights/Features/images/whiteOP.svg
+  custom_dir: overrides
+  favicon: favicon.svg
+  logo: assets/brand/opspilot-logo-white.svg
   features:
     - navigation.sections
     - navigation.footer
@@ -372,6 +373,7 @@ markdown_extensions:
 
 
 extra_css:
+  - stylesheets/opspilot-tokens.css
   - stylesheets/extra.css
 
 extra_javascript:
@@ -379,4 +381,4 @@ extra_javascript:
   - 'script/custom.js'
   - 'script/intercom.js'
 
-copyright: '<a href="https://intergral.com" target="_blank">Copyright © 2026 Intergral GmbH. All rights reserved.</a>'
+copyright: 'An Intergral product · <a href="https://intergral.com" target="_blank">Copyright © 2026 Intergral GmbH. All rights reserved.</a>'
