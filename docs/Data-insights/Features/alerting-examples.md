@@ -1,3 +1,12 @@
+---
+hero:
+  title: "Alerting examples"
+  eyebrow: "Alerting"
+  label: "likely next step:"
+  finding: "try a performance check"
+  href: "#performance-checks"
+---
+
 The following examples demonstrate how to create common alert rules in OpsPilot using the Grafana Ruler-based alerting system. Each example covers the full configuration - query, condition, folder, evaluation group, No Data handling, and notifications.
 
 Before following these examples, make sure you have:

@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+
+{% block extrahead %}
+  <!-- OpsPilot favicons (Brand Guidelines v1.4, page 20) -->
+  <link rel="icon" href="{{ 'favicon.ico' | url }}" sizes="48x48">
+  <link rel="apple-touch-icon" href="{{ 'apple-touch-icon.png' | url }}">
+  <meta name="theme-color" content="#0E1015">
+{% endblock %}
+
+{#-
+  Section banner. A page opts in with front matter, and then leaves out its
+  "# Title" line, because the banner is the page heading:
+
+  ---
+  hero:
+    title: "Integrations Hub"
+    eyebrow: "Integrations"
+    label: "likely next step:"
+    finding: "connect your stack"      (label + finding: 45 characters or fewer)
+    href: "#installing-an-integration"
+  ---
+-#}
+{% block content %}
+  {% if page.meta and page.meta.hero %}
+    {% set h = page.meta.hero %}
+    <header class="op-hero">
+      <p class="op-hero__eyebrow">{{ h.eyebrow }}</p>
+      <h1 class="op-hero__title">{{ h.title or page.title }}</h1>
+      {% if h.finding %}
+        <a class="op-hero__line op-focus" href="{{ h.href or '#' }}">
+          <span class="op-hero__label">{{ h.label or 'likely next step:' }}</span> {{ h.finding }}
+        </a>
+      {% endif %}
+    </header>
+    {% include "partials/tags.html" %}
+    {% include "partials/actions.html" %}
+    {{ page.content }}
+    {% include "partials/source-file.html" %}
+    {% include "partials/feedback.html" %}
+    {% include "partials/comments.html" %}
+  {% else %}
+    {{ super() }}
+  {% endif %}
+{% endblock %}

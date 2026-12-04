@@ -1,4 +1,11 @@
-# Instrumentation Overview
+---
+hero:
+  title: "Instrumentation Overview"
+  eyebrow: "OpenTelemetry"
+  label: "likely next step:"
+  finding: "pick your language"
+  href: "#supported-languages"
+---
 
 Instrumentation enables your application to generate and send telemetry data (traces, metrics, and logs). OpenTelemetry provides two primary approaches: **Zero-code** and **Manual**.
 

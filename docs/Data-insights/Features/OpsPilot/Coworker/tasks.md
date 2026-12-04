@@ -1,4 +1,11 @@
-# Tasks
+---
+hero:
+  title: "Tasks"
+  eyebrow: "Coworker"
+  label: "likely next step:"
+  finding: "create your first task"
+  href: "#creating-tasks"
+---
 
 Tasks are the standing jobs you give Coworker to run in the background. Rather than filling in forms or learning configuration options, you describe what you want in plain language and Coworker shapes it into a task through conversation.
 

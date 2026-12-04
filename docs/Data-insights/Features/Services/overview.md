@@ -1,4 +1,12 @@
-﻿# Services Overview
+---
+hero:
+  title: "Services Overview"
+  eyebrow: "Monitoring"
+  label: "likely next step:"
+  finding: "explore the service graph"
+  href: "#service-graph"
+---
+
 ![!Screenshot](services.png)
 
 <br>

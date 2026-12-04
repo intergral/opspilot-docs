@@ -1,4 +1,11 @@
-# Settings
+---
+hero:
+  title: "Settings"
+  eyebrow: "Coworker"
+  label: "likely next step:"
+  finding: "set your preferences"
+  href: "/Data-insights/Features/OpsPilot/Coworker/Settings/preferences/"
+---
 
 Settings is where you tune Coworker to your team - what it surfaces, how hard it works in the background, how it communicates, and what it can spend - with no config files involved. Open it from the Coworker menu; it's organized into four tabs:
 

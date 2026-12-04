@@ -1,4 +1,11 @@
-
+---
+hero:
+  title: "Tutorials and walkthroughs"
+  eyebrow: "Learn"
+  label: "likely next step:"
+  finding: "get to know the UI"
+  href: "/Getting-started/Tutorials/know-the-ui/"
+---
 
 ## Gain more value from your monitoring
 

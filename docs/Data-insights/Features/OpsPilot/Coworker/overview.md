@@ -1,4 +1,11 @@
-# Coworker
+---
+hero:
+  title: "Coworker"
+  eyebrow: "Meet Coworker"
+  label: "likely next step:"
+  finding: "set up Coworker"
+  href: "/Data-insights/Features/OpsPilot/Coworker/getting-started/"
+---
 
 Coworker is the connective layer that binds your observability data, alerting, service knowledge, and incident response into one place. Rather than switching between dashboards, alert feeds, and runbooks, you get a single AI SRE that watches your systems, investigates what it finds, and hands you a clear, prioritized picture of what needs attention - so your team spends less time fighting tools and more time fixing problems.
 

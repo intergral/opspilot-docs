@@ -1,4 +1,11 @@
-# Kubernetes Monitoring
+---
+hero:
+  title: "Kubernetes Monitoring"
+  eyebrow: "Monitoring"
+  label: "likely next step:"
+  finding: "ship your cluster data"
+  href: "/Monitor-your-data/Kubernetes-monitoring/Shipping/"
+---
 
 ## Introduction to Kubernetes
 

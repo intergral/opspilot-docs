@@ -1,4 +1,11 @@
-# Shipping OpenTelemetry data to OpsPilot
+---
+hero:
+  title: "Shipping OpenTelemetry data to OpsPilot"
+  eyebrow: "OpenTelemetry"
+  label: "likely next step:"
+  finding: "set up the Collector"
+  href: "/Monitor-your-data/OpenTelemetry/Shipping/Collector/"
+---
 
 Shipping OpenTelemetry (OTel) data to OpsPilot centralizes your observability and lets Coworker analyze it, for faster troubleshooting and cross-tier performance optimization. Using a vendor-agnostic OTLP pipeline ensures your monitoring remains flexible and future-proof.
 

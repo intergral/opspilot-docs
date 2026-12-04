@@ -1,4 +1,11 @@
-﻿# Servers Overview
+---
+hero:
+  title: "Servers Overview"
+  eyebrow: "Monitoring"
+  label: "likely next step:"
+  finding: "open a server's details"
+  href: "#server-details"
+---
 
 View and manage your FusionReactor agent servers and instances.
 

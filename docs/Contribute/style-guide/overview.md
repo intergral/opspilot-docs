@@ -1,4 +1,11 @@
-# FusionReactor Style Guide
+---
+hero:
+  title: "FusionReactor Style Guide"
+  eyebrow: "Contribute"
+  label: "likely next step:"
+  finding: "read Describing OpsPilot"
+  href: "/Contribute/style-guide/messaging/"
+---
 
 When writing for the FusionReactor UI, we follow consistent guidelines to ensure clarity and maintain our brand voice. This section addresses frequently asked questions and highlights key elements of our style.
 

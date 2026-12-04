@@ -1,4 +1,11 @@
-﻿# Getting started with OpsPilot
+---
+hero:
+  title: "Getting started with OpsPilot"
+  eyebrow: "Get started"
+  label: "likely next step:"
+  finding: "tell us your stack"
+  href: "#step-1-tell-us-your-stack"
+---
 
 OpsPilot is an AI-powered observability and SRE platform. Sign up and it asks a short set of questions about what you run, sets up the matching integrations for you, then walks you through connecting them - so you're reading live telemetry in minutes instead of wiring up collectors by hand. The questions take about a minute, and you can change your answers any time.
 

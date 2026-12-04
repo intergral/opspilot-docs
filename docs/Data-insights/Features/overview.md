@@ -1,4 +1,11 @@
-# Overview
+---
+hero:
+  title: "UI overview"
+  eyebrow: "Welcome"
+  label: "likely next step:"
+  finding: "customize your dashboard"
+  href: "#customizing-your-dashboard"
+---
 
 The **Overview** page summarizes your whole environment at a glance - integrations, services, servers, applications, alerts, and anomaly detection.
 

@@ -1,3 +1,11 @@
+---
+hero:
+  title: "Releases"
+  eyebrow: "Latest updates"
+  label: "tl;dr:"
+  finding: "what shipped, newest first"
+  href: "#incidents"
+---
 
 ### Incidents
 
