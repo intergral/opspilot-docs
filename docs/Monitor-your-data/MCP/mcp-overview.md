@@ -1,4 +1,11 @@
-# MCP: the Model Context Protocol
+---
+hero:
+  title: "MCP: the Model Context Protocol"
+  eyebrow: "MCP interfaces"
+  label: "likely next step:"
+  finding: "install the OpsPilot MCP"
+  href: "/Monitor-your-data/MCP/MCP/"
+---
 
 **MCP** - the [Model Context Protocol](https://modelcontextprotocol.io/introduction) - is a standardized way for software vendors to make their applications interface to AI tooling. Using MCP, AI models can get up-to-date information to augment their training models.
 

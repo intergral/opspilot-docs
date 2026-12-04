@@ -1,4 +1,11 @@
-# Katie - Kubernetes Tooling for AI
+---
+hero:
+  title: "Katie - Kubernetes Tooling for AI"
+  eyebrow: "MCP interfaces"
+  label: "likely next step:"
+  finding: "install Katie"
+  href: "/Monitor-your-data/Katie/install/"
+---
 
 **Katie** is an AI agent that provides intelligent, real-time analysis of your Kubernetes cluster - investigating health, resource usage, and issues through natural language.
 

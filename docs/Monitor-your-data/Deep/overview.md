@@ -1,3 +1,12 @@
+---
+hero:
+  title: "Deep"
+  eyebrow: "Data collection"
+  label: "likely next step:"
+  finding: "create a tracepoint"
+  href: "/Data-insights/Features/Deep/Create-Tracepoint/"
+---
+
 OpsPilot integrates with Deep, a dynamic instrumentation tool that enhances observability by collecting application data in real-time — without redeployment. Deep dynamically instruments applications to ensure seamless runtime observability, gathering the data you need precisely when you need it.
 
 At the heart of Deep lies its powerful query language, DeepQL. A monitoring-centric query and command language, that draws inspiration from PromQL, streamlines the real-time addition and manipulation of logs, metrics, traces, and live data snapshots. This empowers users with more effective debugging, heightened system visibility, and improved performance monitoring capabilities.

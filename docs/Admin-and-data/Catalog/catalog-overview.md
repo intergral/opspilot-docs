@@ -1,4 +1,11 @@
-# Catalog Overview
+---
+hero:
+  title: "Catalog Overview"
+  eyebrow: "Catalog"
+  label: "likely next step:"
+  finding: "review your entries"
+  href: "/Admin-and-data/Catalog/entries/"
+---
 
 The Service Catalog is a persistent record of everything you run - your services and the infrastructure they depend on. Unlike the Services overview, which shows only what is currently sending telemetry, the catalog keeps every entry whether it is active or quiet.
 

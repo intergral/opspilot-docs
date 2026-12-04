@@ -1,4 +1,11 @@
-# Alert Rules
+---
+hero:
+  title: "Alert Rules"
+  eyebrow: "Alerting"
+  label: "likely next step:"
+  finding: "create an alert rule"
+  href: "#creating-an-alert-rule"
+---
 
 A well-configured alert rule is the difference between knowing about a problem before your users do and finding out from a support ticket. The Alert Rules page is where you build, manage, and investigate every alert rule in your environment - with a live view of what's firing, what's pending, and what's healthy, all in one place.
 

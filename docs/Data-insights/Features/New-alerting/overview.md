@@ -1,4 +1,11 @@
-# Alerting
+---
+hero:
+  title: "Alerting"
+  eyebrow: "Monitoring"
+  label: "likely next step:"
+  finding: "pick rules or detectors"
+  href: "#rules-or-detectors"
+---
 
 Alerting tells you when something needs attention - ideally before your users do. It covers the static rules you define, the AI detectors that learn what normal looks like for you, and the notification setup that decides who hears about it and when.
 

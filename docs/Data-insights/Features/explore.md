@@ -1,4 +1,11 @@
-# Explore
+---
+hero:
+  title: "Explore"
+  eyebrow: "Explore"
+  label: "likely next step:"
+  finding: "go queryless"
+  href: "#go-queryless"
+---
 
 When you know what you're looking for, Explore lets you query it directly. Skip the dashboard, pick a datasource, build or write your query, and get the answer, without creating a panel or navigating through a pre-built view.
 

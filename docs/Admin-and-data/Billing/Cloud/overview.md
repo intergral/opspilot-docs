@@ -1,4 +1,11 @@
-﻿# Billing
+---
+hero:
+  title: "Billing"
+  eyebrow: "Administration"
+  label: "likely next step:"
+  finding: "buy a subscription"
+  href: "#purchasing-a-subscription"
+---
 
 OpsPilot uses a unified billing model that covers both on-premise and cloud usage in one place.
 

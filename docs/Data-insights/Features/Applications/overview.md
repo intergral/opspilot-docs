@@ -1,4 +1,11 @@
-# Applications Overview
+---
+hero:
+  title: "Applications Overview"
+  eyebrow: "Monitoring"
+  label: "likely next step:"
+  finding: "expand an application"
+  href: "#expanding-an-application"
+---
 
 Monitor and analyze your application performance and behavior.
 

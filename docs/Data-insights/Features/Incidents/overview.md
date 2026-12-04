@@ -1,4 +1,11 @@
-# Incidents
+---
+hero:
+  title: "Incidents"
+  eyebrow: "Monitoring"
+  label: "likely next step:"
+  finding: "declare an incident"
+  href: "#declaring-an-incident"
+---
 
 When something breaks, the last thing your team needs is to fight its tools. Incidents pulls the whole response onto one page - declaration, coordination, communication, and post-mortem - so your team spends less time figuring out what to do and more time fixing the problem.
 

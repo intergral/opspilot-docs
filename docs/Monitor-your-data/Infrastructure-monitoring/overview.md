@@ -1,4 +1,11 @@
-﻿# Infrastructure Monitoring
+---
+hero:
+  title: "Infrastructure Monitoring"
+  eyebrow: "Data collection"
+  label: "likely next step:"
+  finding: "get started with Alloy"
+  href: "#getting-started-with-alloy"
+---
 
 OpsPilot collects infrastructure metrics, logs, and traces using **Grafana Alloy** - a lightweight, vendor-neutral collector that runs on your hosts and pipelines telemetry signals to OpsPilot in a single agent.
 
