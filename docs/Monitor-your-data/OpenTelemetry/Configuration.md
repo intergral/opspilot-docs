@@ -132,12 +132,10 @@ http_requests_total{job="checkout-api", service_version="2.3.1"}
 Distinguish between environments (development, staging, production).
 
 ```python
-from opentelemetry.semconv.resource import ResourceAttributes
-
 resource = Resource.create({
     SERVICE_NAME: "checkout-api",
     SERVICE_VERSION: "2.3.1",
-    ResourceAttributes.DEPLOYMENT_ENVIRONMENT: "production"
+    "deployment.environment.name": "production"
 })
 ```
 
