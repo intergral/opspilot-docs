@@ -4,7 +4,7 @@
 
 The FusionReactor Agent monitors Java and ColdFusion. It provides real-time and historical data on web transactions, memory and CPU usage, database query performance, code details like memory and thread profiling, garbage collection data, automated error detection, and more.
 
-Current version: 2026.2.0 - 3 December 2026
+Current version: 2026.2.1 - 10 December 2026
 
 !!! info "Learn more" 
     [Release notes](/Latest-updates/release-notes/) <br>
@@ -35,12 +35,12 @@ After successfully installing FRAM and activating your license key, the subseque
 
 <div style="padding:56.25% 0 0 0;position:relative;"><iframe src="https://player.vimeo.com/video/928407289?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write" style="position:absolute;top:0;left:0;width:100%;height:100%;" title="How to install a FusionReactor instance using FRAM"></iframe></div><script src="https://player.vimeo.com/api/player.js"></script>
 
-**Step 3**: Install the Observabilty Agent (optional)
+**Step 3**: Monitor your infrastructure with Grafana Alloy (optional)
 
-FusionReactor has significantly simplified monitoring integrations beyond ColdFusion and Java With the inclusion of the Observability Agent in the FRAM installation package, accessing the installation option is conveniently available through your updated FRAM UI.   <br>
+To monitor your wider infrastructure - hosts, containers, databases, and cloud services - alongside your Java and ColdFusion applications, OpsPilot uses [Grafana Alloy](/Monitor-your-data/Infrastructure-monitoring/overview/), a lightweight, vendor-neutral collector.   <br>
 
 !!! info "Learn more"
-    [Observability Agent](https://docs.fusionreactor.io/Monitor-your-data/Observability-agent/Installation/FRAM/)
+    [Infrastructure Monitoring with Grafana Alloy](/Monitor-your-data/Infrastructure-monitoring/overview/)
     
 
 ### Manual 
@@ -107,7 +107,7 @@ Manually installing FusionReactor requires you to directly place the FusionReact
     <br>
 
     !!! info "Learn more"
-        [Install in Docker](https://docs.fusionreactor.io/Monitor-your-data/Observability-agent/Installation/Docker/)
+        [Infrastructure Monitoring with Grafana Alloy](/Monitor-your-data/Infrastructure-monitoring/overview/)
 
 
 
@@ -165,68 +165,13 @@ Manually installing FusionReactor requires you to directly place the FusionReact
 
 ---
 
-## Observability Agent
+## Infrastructure Monitoring with Grafana Alloy
 
-The Observability Agent, an [open source](https://github.com/intergral/observability-agent/releases) autoconfiguration and installation tool, is a wrapper for the [Grafana Agent](https://github.com/grafana/agent) that can install the agent,
-detect which services are running on your machine, and automatically create a configuration file with integrations for detected services.
-
-!!! info 
-    For a simple install that doesn't rely on scripts, the Observability Agent is available via [FRAM](https://docs.fusionreactor.io/Monitor-your-data/Observability-agent/Installation/FRAM/)
-
-### FRAM
-
-After you have installed or upgraded your FRAM version, you’ll find the Observability Agent installer on the FRAM summary screen. Click the **Install** button, then **Configure Install**, and here you can configure your integrations to start monitoring them with OpsPilot.
-
-!!! note
-    To install the Observability Agent via FRAM, you must have a minimum version of FusionReactor 12.
-
-
-<div style="padding:56.25% 0 0 0;position:relative;"><iframe src="https://player.vimeo.com/video/928407325?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write" style="position:absolute;top:0;left:0;width:100%;height:100%;" title="How to install the Observability Agent using FRAM"></iframe></div><script src="https://player.vimeo.com/api/player.js"></script>
-
-### Local install using code snippets
-
-#### Linux
-
-In a terminal, download and run the installer
-
-````
-curl -O -L "https://github.com/intergral/observability-agent/releases/latest/download/observability-agent-autoconf.sh"
-chmod a+x "observability-agent-autoconf.sh"
-sudo /bin/bash observability-agent-autoconf.sh
-````
-
-#### Windows   
-
-In a terminal, download and run the installer
-
-````
-Invoke-WebRequest -Uri "https://github.com/intergral/observability-agent/releases/latest/download/observability-agent-autoconf.ps1" -OutFile "observability-agent-autoconf.ps1".\observability-agent-autoconf.ps1
-````
-
-
-### Docker
-
-**Step 1**: Prepare the API key
-
-Before running your application in Docker, obtain an [API key](https://docs.fusionreactor.io/Monitor-your-data/Observability-agent/overview/#step-1-generate-an-api-key) from the service or application you are working with. This API key is essential for authentication and configuration.
-
-**Step 2**: Determine the environment variables
-
-Determine which [environment variables](https://docs.fusionreactor.io/Monitor-your-data/Observability-agent/Configuration/) are required for your specific service or application. These environment variables are used to configure and customize the behavior of the service when running in Docker. 
-
-
-**Step 3**: Run the Docker container
-
- ```
-docker run --env api_key=<your_api_key> --env mysql_connection_string=root:my-secret-pw@(mysql:3306)/ intergral/observability-agent:latest
-```
-
- <iframe src="https://player.vimeo.com/video/827268952?h=0f2c0e8fad" width="640" height="360" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-
+To monitor your wider infrastructure - hosts, containers, databases, and cloud services - alongside your Java and ColdFusion applications, OpsPilot uses **Grafana Alloy**: a lightweight, vendor-neutral collector that gathers metrics, logs, and traces and ships them to OpsPilot through a single agent. It runs on Linux, Windows, macOS, Kubernetes, and Docker.
 
 !!! info "Learn more"
-    [Observability Agent ](https://docs.fusionreactor.io/Monitor-your-data/Observability-agent/overview/)
-        
+    [Infrastructure Monitoring overview](/Monitor-your-data/Infrastructure-monitoring/overview/) <br>
+    [Grafana Alloy shipping guide](/Monitor-your-data/OpenTelemetry/Shipping/Grafana-agent/)
 
 
 ---

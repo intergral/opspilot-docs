@@ -1,6 +1,13 @@
 
 # FusionReactor Agent Releases
 
+## 2026.2.1 - 10th Dec. 2026
+
+| Issue Type | Summary                                                     |
+|------------|-------------------------------------------------------------|
+| Security   | Update FRAM to Java 8u514.                                  |
+| Security   | Update various dependencies to address high-severity CVEs.  |
+
 ## 2026.2.0 - 3rd Dec. 2026
 
 | Issue Type              | Summary                                                                                     |
