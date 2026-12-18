@@ -349,8 +349,19 @@ plugins:
          'Data-insights/Features/Integrations/SDKs/sdk-integrations.md': 'Data-insights/Features/integrations.md'
          'Data-insights/Features/Integrations/SDKs/fusionreactor.md': 'Data-insights/Features/integrations.md'
          'Data-insights/Features/Integrations/Ticketing/jira.md': 'Data-insights/Features/integrations.md'
-         
-           
+         'Data-insights/Features/Alerting/Alerts-overview.md': 'Data-insights/Features/New-alerting/overview.md'
+         'Data-insights/Features/Alerting/Alert-Rules/Configure-rules.md': 'Data-insights/Features/New-alerting/rules.md'
+         'Data-insights/Features/Alerting/Active-alerts.md': 'Data-insights/Features/New-alerting/status.md'
+         'Data-insights/Features/Alerting/Contact-points.md': 'Data-insights/Features/New-alerting/contact-points.md'
+         'Data-insights/Features/Alerting/Notifications.md': 'Data-insights/Features/New-alerting/notification-policy.md'
+         'Data-insights/Features/Alerting/Silences.md': 'Data-insights/Features/New-alerting/silences.md'
+         'Data-insights/Features/Alerting/Mute-timings.md': 'Data-insights/Features/New-alerting/time-intervals.md'
+         'Data-insights/Features/Alerting/Templates.md': 'Data-insights/Features/New-alerting/annotation-templates.md'
+         'Data-insights/Features/Alerting/FAQ.md': 'Data-insights/Features/New-alerting/faq.md'
+         'Data-insights/Features/Anomaly-Detection/ADoverview.md': 'Data-insights/Features/New-alerting/service-anomaly-detectors.md'
+         'Data-insights/Features/Anomaly-Detection/ADuserguide.md': 'Data-insights/Features/New-alerting/custom-anomaly-detectors.md'
+
+
 markdown_extensions:
   - pymdownx.highlight:
       anchor_linenums: true
