@@ -70,7 +70,7 @@ You can create an alert using the data usage metrics to notify you before you ex
 - `fr_usage_minutes` - alert when FR instance hours approach your seat allowance
 
 !!! info "Learn more"
-    [Create an alert rule](/Data-insights/Features/Alerting/Alert-Rules/Configure-rules/)
+    [Create an alert rule](/Data-insights/Features/New-alerting/rules/)
 
 ## What is the difference between annual and monthly pricing?
 
